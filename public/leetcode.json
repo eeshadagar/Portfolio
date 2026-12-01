@@ -1,18 +1,18 @@
 {
   "username": "eeshadagar",
-  "ranking": 3328285,
+  "ranking": 3329569,
   "totalSolved": 38,
-  "totalQuestions": 4128,
+  "totalQuestions": 4129,
   "easySolved": 22,
   "totalEasy": 979,
   "mediumSolved": 14,
   "totalMedium": 2154,
   "hardSolved": 2,
-  "totalHard": 995,
+  "totalHard": 996,
   "submissionsLastYear": 0,
   "activeDays": 0,
   "maxStreak": 0,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "recentSolved": [
     {
       "title": "Longest Substring Without Repeating Characters",
