@@ -1,26 +1,26 @@
 {
   "username": "eeshadagar",
-  "ranking": 3337938,
+  "ranking": 3339509,
   "totalSolved": 38,
-  "totalQuestions": 4137,
+  "totalQuestions": 4138,
   "easySolved": 22,
   "totalEasy": 979,
   "mediumSolved": 14,
   "totalMedium": 2160,
   "hardSolved": 2,
-  "totalHard": 998,
+  "totalHard": 999,
   "submissionsLastYear": 0,
   "activeDays": 0,
   "maxStreak": 0,
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "recentSolved": [
     {
       "title": "Longest Substring Without Repeating Characters",
-      "when": "2 months ago"
+      "when": "3 months ago"
     },
     {
       "title": "Fruit Into Baskets",
-      "when": "2 months ago"
+      "when": "3 months ago"
     },
     {
       "title": "Minimum Size Subarray Sum",
