@@ -1,19 +1,23 @@
 {
   "username": "eeshadagar",
-  "ranking": 3348541,
-  "totalSolved": 38,
-  "totalQuestions": 4142,
+  "ranking": 3302021,
+  "totalSolved": 39,
+  "totalQuestions": 4143,
   "easySolved": 22,
   "totalEasy": 980,
-  "mediumSolved": 14,
+  "mediumSolved": 15,
   "totalMedium": 2162,
   "hardSolved": 2,
-  "totalHard": 1000,
+  "totalHard": 1001,
   "submissionsLastYear": 0,
   "activeDays": 0,
   "maxStreak": 0,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "recentSolved": [
+    {
+      "title": "Longest Repeating Character Replacement",
+      "when": "today"
+    },
     {
       "title": "Longest Substring Without Repeating Characters",
       "when": "3 months ago"
@@ -29,16 +33,12 @@
     {
       "title": "Sort Colors",
       "when": "3 months ago"
-    },
-    {
-      "title": "3Sum Closest",
-      "when": "3 months ago"
     }
   ],
   "languages": [
     {
       "name": "Python3",
-      "solved": 38
+      "solved": 39
     },
     {
       "name": "Python",
@@ -52,11 +52,11 @@
     },
     {
       "name": "Hash Table",
-      "count": 13
+      "count": 14
     },
     {
       "name": "String",
-      "count": 10
+      "count": 11
     },
     {
       "name": "Sorting",
