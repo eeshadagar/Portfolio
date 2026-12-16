@@ -1,6 +1,6 @@
 {
   "username": "eeshadagar",
-  "ranking": 3302021,
+  "ranking": 3303499,
   "totalSolved": 39,
   "totalQuestions": 4143,
   "easySolved": 22,
@@ -12,11 +12,11 @@
   "submissionsLastYear": 0,
   "activeDays": 0,
   "maxStreak": 0,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "recentSolved": [
     {
       "title": "Longest Repeating Character Replacement",
-      "when": "today"
+      "when": "yesterday"
     },
     {
       "title": "Longest Substring Without Repeating Characters",
