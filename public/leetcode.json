@@ -1,22 +1,22 @@
 {
   "username": "eeshadagar",
-  "ranking": 3310320,
+  "ranking": 3311840,
   "totalSolved": 39,
-  "totalQuestions": 4151,
+  "totalQuestions": 4152,
   "easySolved": 22,
   "totalEasy": 982,
   "mediumSolved": 15,
   "totalMedium": 2166,
   "hardSolved": 2,
-  "totalHard": 1003,
+  "totalHard": 1004,
   "submissionsLastYear": 0,
   "activeDays": 0,
   "maxStreak": 0,
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "recentSolved": [
     {
       "title": "Longest Repeating Character Replacement",
-      "when": "7 days ago"
+      "when": "8 days ago"
     },
     {
       "title": "Longest Substring Without Repeating Characters",
