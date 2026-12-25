@@ -1,6 +1,6 @@
 {
   "username": "eeshadagar",
-  "ranking": 3313249,
+  "ranking": 3314438,
   "totalSolved": 39,
   "totalQuestions": 4152,
   "easySolved": 22,
@@ -12,11 +12,11 @@
   "submissionsLastYear": 0,
   "activeDays": 0,
   "maxStreak": 0,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "recentSolved": [
     {
       "title": "Longest Repeating Character Replacement",
-      "when": "9 days ago"
+      "when": "10 days ago"
     },
     {
       "title": "Longest Substring Without Repeating Characters",
@@ -28,7 +28,7 @@
     },
     {
       "title": "Minimum Size Subarray Sum",
-      "when": "3 months ago"
+      "when": "4 months ago"
     },
     {
       "title": "Sort Colors",
